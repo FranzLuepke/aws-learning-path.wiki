@@ -1,8 +1,8 @@
 Welcome to the aws-learning-path wiki!
 
+This is the cocumentation for AWS learning path. 
+
 # Index
-
-
 - [1. Core AWS Storage Services](https://github.com/FranzLuepke/aws-learning-path/wiki/1.-Core-AWS-Storage-Services)
   - [1.1. On Premises Storage versus AWS Cloud Storage](https://github.com/FranzLuepke/aws-learning-path/wiki/1.1.-On-Premises-Storage-versus-AWS-Cloud-Storage)
   - [1.2. Introduction to the AWS Storage Portfolio](https://github.com/FranzLuepke/aws-learning-path/wiki/1.2.-Introduction-to-the-AWS-Storage-Portfolio)
